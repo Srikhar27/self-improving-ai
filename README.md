@@ -83,15 +83,6 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
-## Hackathon Demo Walkthrough
-
-1. Register or sign in on the UI.
-2. Send: `"My name is Rahul. I am a final-year computer science student."` -> Memories are extracted and saved to SQLite + FAISS.
-3. Click **New Chat** and ask: `"Suggest a project for me."` -> The assistant retrieves Rahul's CS student profile in the right-side Context Panel and tailors project ideas.
-4. Give **Improve** (thumbs-down) feedback or tell the AI: `"I am more interested in computer vision."` -> User preferences are updated in long-term memory.
-5. Ask: `"Suggest another project for me."` -> Recommendations shift to Computer Vision projects, and the right-side panel displays the exact memories used.
-6. Restart the backend server and reload the page — all conversations, memories, and FAISS indexes persist.
-
 ## Demo Screenshots
 
 ### 1. User Registration & Sign In
