@@ -91,3 +91,23 @@ Open `http://localhost:5173` in your browser.
 4. Give **Improve** (thumbs-down) feedback or tell the AI: `"I am more interested in computer vision."` -> User preferences are updated in long-term memory.
 5. Ask: `"Suggest another project for me."` -> Recommendations shift to Computer Vision projects, and the right-side panel displays the exact memories used.
 6. Restart the backend server and reload the page — all conversations, memories, and FAISS indexes persist.
+
+## Demo Screenshots
+
+### 1. User Registration & Sign In
+![Create Account](docs/screenshots/01-register.png)
+![Sign In](docs/screenshots/02-login.png)
+
+### 2. Memory Dashboard
+![Memory Dashboard](docs/screenshots/03-memory-dashboard.png)
+
+### 3. Context-Aware AI Chat & Right-Side Memory Panel
+![Chat and Context Panel](docs/screenshots/04-chat-and-context-panel.jpg)
+![Level-Wise Interview Questions and Answers](docs/screenshots/05-chat-level-wise-qa.jpg)
+
+### 4. Analytics Dashboard
+![Analytics Dashboard](docs/screenshots/06-analytics.png)
+
+### 5. Settings & Self-Improvement Architecture
+![Settings and Architecture](docs/screenshots/07-settings-architecture.png)
+
